@@ -1,0 +1,16 @@
+v1_diagnostic_section,spawns,total_bytes,mean_bytes_per_spawn
+Rent,1200,0,0.0
+Optional collider lookup and restore,1200,743926,619.9383
+Prefab name,1200,43481,36.2342
+Transform,1200,0,0.0
+Layer assignment,1200,96208,80.1733
+Spawner trait reset,1200,135094,112.5783
+Runtime lookup and second trait reset,1200,134876,112.3967
+Runtime scale and health,1200,91,0.0758
+Status effect rules,1200,433228,361.0233
+"Visual, movement, attack, health bar",1200,200,0.1667
+Spawn traits,1200,48190,40.1583
+Visibility OnEnable plus explicit Arm,1200,167596,139.6633
+Sorting OnEnable,1200,53556,44.63
+Wave registration,1200,311213,259.3442
+Remaining activation and other code,1200,30975,25.8125

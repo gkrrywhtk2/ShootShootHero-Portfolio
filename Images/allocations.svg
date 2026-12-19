@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="596" viewBox="0 0 1152 596" role="img" aria-labelledby="title desc">
+<title id="title">버전별 몬스터 스폰 및 루프 할당량</title>
+<desc id="desc">Unity Editor에서 활성 몬스터 100마리 중 매 프레임 10마리씩 재사용했다. 왼쪽은 스폰 호출의 할당량이며 오른쪽은 반환과 스폰이 포함된 루프 전체의 할당량이다.</desc>
+<rect width="1152" height="596" rx="14" fill="#FAFCFE"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<text x="38" y="48" font-size="28" font-weight="700" text-anchor="start" fill="#20364E">몬스터 재사용 시 메모리 할당량</text>
+<text x="38" y="81" font-size="17" font-weight="400" text-anchor="start" fill="#516881">Unity Editor  ·  몬스터 100마리 유지  ·  프레임당 10마리 재사용  ·  각 버전 5회 측정</text>
+<text x="1114" y="47" font-size="15" font-weight="700" text-anchor="end" fill="#116254">SHOOT SHOOT HERO    /    V0 – V6</text>
+<text x="38" y="133" font-size="17" font-weight="700" text-anchor="start" fill="#20364E">버전별 변경점</text>
+<text x="311" y="133" font-size="17" font-weight="700" text-anchor="start" fill="#20364E">스폰 호출 1회  (B)</text>
+<text x="733" y="133" font-size="17" font-weight="700" text-anchor="start" fill="#20364E">반환과 스폰을 포함한 루프  (B/프레임)</text>
+<rect x="36" y="150" width="1080.0000" height="1" rx="0" fill="#CAD5E4"/>
+<text x="38" y="186" font-size="17" font-weight="700" text-anchor="start" fill="#4B6681">V0</text>
+<text x="90" y="186" font-size="17" font-weight="500" text-anchor="start" fill="#20364E">기준선</text>
+<rect x="311" y="171" width="266.0000" height="16" rx="3" fill="#E0E8EF"/>
+<rect x="311" y="171" width="263.9530" height="16" rx="3" fill="#8699AB"/>
+<text x="682" y="186" font-size="17" font-weight="600" text-anchor="end" fill="#20364E">1,786.15</text>
+<rect x="733" y="171" width="266.0000" height="16" rx="3" fill="#E0E8EF"/>
+<rect x="733" y="171" width="259.2907" height="16" rx="3" fill="#8699AB"/>
+<text x="1112" y="186" font-size="17" font-weight="600" text-anchor="end" fill="#20364E">21,445.09</text>
+<text x="38" y="237" font-size="17" font-weight="700" text-anchor="start" fill="#4B6681">V1</text>
+<text x="90" y="237" font-size="17" font-weight="500" text-anchor="start" fill="#20364E">큐 기반 재사용</text>
+<rect x="311" y="222" width="266.0000" height="16" rx="3" fill="#E0E8EF"/>
+<rect x="311" y="222" width="263.9551" height="16" rx="3" fill="#8699AB"/>
+<text x="682" y="237" font-size="17" font-weight="600" text-anchor="end" fill="#20364E">1,786.16</text>
+<rect x="733" y="222" width="266.0000" height="16" rx="3" fill="#E0E8EF"/>
+<rect x="733" y="222" width="259.2881" height="16" rx="3" fill="#8699AB"/>
+<text x="1112" y="237" font-size="17" font-weight="600" text-anchor="end" fill="#20364E">21,444.88</text>
+<text x="38" y="288" font-size="17" font-weight="700" text-anchor="start" fill="#4B6681">V2</text>
+<text x="90" y="288" font-size="17" font-weight="500" text-anchor="start" fill="#20364E">컴포넌트 탐색</text>
+<rect x="311" y="273" width="266.0000" height="16" rx="3" fill="#E0E8EF"/>
+<rect x="311" y="273" width="128.2896" height="16" rx="3" fill="#326AAF"/>
+<text x="682" y="288" font-size="17" font-weight="600" text-anchor="end" fill="#20364E">868.12</text>
+<rect x="733" y="273" width="266.0000" height="16" rx="3" fill="#E0E8EF"/>
+<rect x="733" y="273" width="148.2936" height="16" rx="3" fill="#326AAF"/>
+<text x="1112" y="288" font-size="17" font-weight="600" text-anchor="end" fill="#20364E">12,264.89</text>
+<text x="38" y="339" font-size="17" font-weight="700" text-anchor="start" fill="#4B6681">V3</text>
+<text x="90" y="339" font-size="17" font-weight="500" text-anchor="start" fill="#20364E">규칙 복사와 특성 순회</text>
+<rect x="311" y="324" width="266.0000" height="16" rx="3" fill="#E0E8EF"/>
+<rect x="311" y="324" width="69.1795" height="16" rx="3" fill="#326AAF"/>
+<text x="682" y="339" font-size="17" font-weight="600" text-anchor="end" fill="#20364E">468.13</text>
+<rect x="733" y="324" width="266.0000" height="16" rx="3" fill="#E0E8EF"/>
+<rect x="733" y="324" width="99.9226" height="16" rx="3" fill="#326AAF"/>
+<text x="1112" y="339" font-size="17" font-weight="600" text-anchor="end" fill="#20364E">8,264.27</text>
+<text x="38" y="390" font-size="17" font-weight="700" text-anchor="start" fill="#4B6681">V4</text>
+<text x="90" y="390" font-size="17" font-weight="500" text-anchor="start" fill="#20364E">사망 이벤트 구독</text>
+<rect x="311" y="375" width="266.0000" height="16" rx="3" fill="#E0E8EF"/>
+<rect x="311" y="375" width="31.3482" height="16" rx="3" fill="#326AAF"/>
+<text x="682" y="390" font-size="17" font-weight="600" text-anchor="end" fill="#20364E">212.13</text>
+<rect x="733" y="375" width="266.0000" height="16" rx="3" fill="#E0E8EF"/>
+<rect x="733" y="375" width="68.9846" height="16" rx="3" fill="#326AAF"/>
+<text x="1112" y="390" font-size="17" font-weight="600" text-anchor="end" fill="#20364E">5,705.49</text>
+<text x="38" y="441" font-size="17" font-weight="700" text-anchor="start" fill="#4B6681">V5</text>
+<text x="90" y="441" font-size="17" font-weight="500" text-anchor="start" fill="#20364E">화면 진입 판정</text>
+<rect x="311" y="426" width="266.0000" height="16" rx="3" fill="#E0E8EF"/>
+<rect x="311" y="426" width="11.2489" height="16" rx="3" fill="#326AAF"/>
+<text x="682" y="441" font-size="17" font-weight="600" text-anchor="end" fill="#20364E">76.12</text>
+<rect x="733" y="426" width="266.0000" height="16" rx="3" fill="#E0E8EF"/>
+<rect x="733" y="426" width="52.5291" height="16" rx="3" fill="#326AAF"/>
+<text x="1112" y="441" font-size="17" font-weight="600" text-anchor="end" fill="#20364E">4,344.51</text>
+<rect x="21" y="461" width="1110.0000" height="49" rx="9" fill="#E2F4F0"/>
+<text x="38" y="492" font-size="17" font-weight="700" text-anchor="start" fill="#126253">V6</text>
+<text x="90" y="492" font-size="17" font-weight="700" text-anchor="start" fill="#20364E">이름과 시각 효과</text>
+<rect x="311" y="477" width="266.0000" height="16" rx="3" fill="#E0E8EF"/>
+<rect x="311" y="477" width="0.0172" height="16" rx="3" fill="#0A7967"/>
+<text x="682" y="492" font-size="17" font-weight="600" text-anchor="end" fill="#11574D">0.12</text>
+<rect x="733" y="477" width="266.0000" height="16" rx="3" fill="#E0E8EF"/>
+<rect x="733" y="477" width="28.8315" height="16" rx="3" fill="#0A7967"/>
+<text x="1112" y="492" font-size="17" font-weight="600" text-anchor="end" fill="#11574D">2,384.56</text>
+<rect x="36" y="529" width="1080.0000" height="1" rx="0" fill="#CAD5E4"/>
+<text x="38" y="565" font-size="15" font-weight="400" text-anchor="start" fill="#536679">회차별 평균의 중앙값. 왼쪽 막대의 범위는 0–1,800B, 오른쪽은 0–22,000B이다. 에디터의 GC 할당 카운터로 측정했다.</text>
+</g></svg>

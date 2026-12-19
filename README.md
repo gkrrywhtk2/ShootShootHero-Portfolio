@@ -2,6 +2,25 @@
 
 **모바일 캐주얼 게임**　/　1인 개발　/　Unity · C#　/　Android · iOS
 
+## 구현 문서
+
+| 순서 | 주제 | 구현 내용 |
+| ---: | --- | --- |
+| 01 | [ScriptableObject와 스킬 모듈화](Combat/Skills.md) | 신규 스킬을 추가할 때 구현할 부분과 재사용하는 강화 절차 |
+| 02 | [공통 피해 처리 파이프라인](Combat/Damage.md) | 치명타와 몬스터 특성을 반영한 뒤 실제 피해량을 집계하는 기준 |
+| 03 | [Queue 기반 오브젝트 풀링](Performance/ObjectPooling.md) | 순차 탐색을 없애고 중복 반환을 처리한 방법 |
+| 04 | [컴포넌트 탐색과 ListPool](Performance/MemoryOptimization.md) | 재사용 시 중복 탐색과 결과 배열 할당을 줄인 과정 |
+| 05 | [몬스터 스폰·반환 부하 테스트](Performance/Results.md) | Unity Editor 측정 구간의 프레임당 GC 할당량 88.9% 감소 |
+| 06 | [Google·Apple 로그인](Mobile/Auth.md) | 진행 기록을 보존하면서 게스트 계정에 로그인 수단을 연결하는 순서 |
+| 07 | [Unity IAP 결제 복구](Mobile/Purchases.md) | 지급 직후 응답이 끊긴 주문을 복구하고 중복 지급을 검사하는 방법 |
+| 08 | [AdMob 보상형 광고](Mobile/RewardedAds.md) | 중복 콜백과 저장 실패를 구분해 한 번만 보상하는 방법 |
+| 09 | [Unity Localization과 TextMeshPro](Mobile/Localization.md) | 10개 언어의 글꼴과 행간을 조정하고 버튼 영역을 검사하는 테스트 |
+| 10 | [Unity Editor와 웨이브 CSV](Tools/Waves.md) | 45개 스테이지에 걸친 900개 웨이브의 배치 데이터와 에셋 연결 |
+| 11 | [웹 관리자 페이지와 게임 데이터](Operations/Tables.md) | 앱 업데이트 없이 9종의 테이블을 변경하고 클라이언트에 반영하는 과정 |
+| 12 | [DEV/LIVE 환경 분리](Operations/Deployment.md) | 검토 이후 값이 바뀐 밸런스 데이터의 반영을 막는 버전 검사 |
+
+피격 판정과 다국어 UI 문서의 `SAMPLE` 이미지는 동작을 설명하기 위해 AI로 제작했습니다.
+
 ## 이미 풀링한 몬스터를 다시 꺼내는 데 왜 1,786B가 필요했을까?
 
 슛슛 히어로의 일반 스테이지 45개에서 한 웨이브에 등장하도록 설정한 몬스터는 최대 115마리입니다. 매번 새로 생성하는 비용을 피하려고 비활성 몬스터를 재사용했지만, 스폰할 때마다 풀을 처음부터 검색하고 상태를 초기화하는 비용은 남아 있었습니다.
@@ -22,16 +41,16 @@
 
 | 기술 문서 | 확인할 수 있는 내용 |
 |---|---|
-| [01　벤치마크 도구](Performance/Benchmark.md) | 스폰 호출과 게임 루프를 나눠 측정하고 7개 시나리오의 작업량을 맞춘 방법 |
-| [02　Queue 기반 오브젝트 풀링](Performance/ObjectPooling.md) | 재사용 순서에 따른 지연을 추적하고 중복 반환과 큐 확장에 대응한 과정 |
-| [03　스폰 메모리 최적화](Performance/MemoryOptimization.md) | 1,200회 진단으로 할당 지점을 좁힌 뒤 초기화 코드를 다섯 단계로 바꾼 과정 |
-| [04　V0–V6 측정 결과](Performance/Results.md) | 단계별 비교, 실제 스테이지 데이터로 교차 확인한 결과, 기능 테스트와 측정 한계 |
+| [벤치마크 도구](Performance/Benchmark.md) | 스폰 호출과 게임 루프를 나눠 측정하고 7개 시나리오의 작업량을 맞춘 방법 |
+| [Queue 기반 오브젝트 풀링](Performance/ObjectPooling.md) | 재사용 순서에 따른 지연을 추적하고 중복 반환과 큐 확장에 대응한 과정 |
+| [스폰 메모리 최적화](Performance/MemoryOptimization.md) | 1,200회 진단으로 할당 지점을 좁힌 뒤 초기화 코드를 다섯 단계로 바꾼 과정 |
+| [V0–V6 측정 결과](Performance/Results.md) | 단계별 비교, 실제 스테이지 데이터로 교차 확인한 결과, 기능 테스트와 측정 한계 |
 
 ![V0부터 V6까지 스폰 한 번과 반환을 포함한 한 프레임의 관리 메모리 할당량](Images/allocations.svg)
 
 ## 데이터 검증
 
-각 문서에는 해당 버전에서 발췌한 C# 코드가 있습니다. 이 저장소의 공개 범위는 성능 분석에 사용한 코드 발췌, 측정 자료, 집계 도구입니다. 게임 전체 소스와 에셋은 포함하지 않았습니다.
+성능 분석 문서에는 해당 버전에서 발췌한 C# 코드와 측정 자료가 있습니다. 아래 집계 도구로 버전별 측정값을 다시 계산할 수 있습니다.
 
 [회차별 결과 245건](Data/runs.csv) · [프레임별 수치 784,000건](Data/frames.csv.gz) · [검증 코드](Data/verify.py)
 

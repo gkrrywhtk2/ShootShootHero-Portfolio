@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="432" viewBox="0 0 1120 432" role="img" aria-labelledby="chartTitle chartDesc">
+  <title id="chartTitle">몬스터 한 마리의 컴포넌트 조회에 할당된 관리 메모리</title>
+  <desc id="chartDesc">기존 배열 방식은 특성 조회 2회와 레이어 조회 1회에 304 B, 중복된 특성 조회를 없앤 뒤에는 192 B, 같은 두 조회에 예열된 ListPool을 적용하면 0 B가 측정됐다.</desc>
+  <rect x="1" y="1" width="1118" height="430" rx="16" fill="#FAFBFD" stroke="#D9E2E9" stroke-width="2"/>
+  <g font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" fill="#182D47">
+    <text x="38" y="50" font-size="29" font-weight="700">몬스터 한 마리의 컴포넌트 조회에 할당된 메모리</text>
+    <g font-size="19" fill="#445671">
+      <rect x="798" y="31" width="18" height="18" rx="4" fill="#345FBD"/>
+      <text x="824" y="47">특성 조회</text>
+      <rect x="940" y="31" width="18" height="18" rx="4" fill="#127A73"/>
+      <text x="966" y="47">레이어 조회</text>
+    </g>
+    <path d="M38 76H1082" stroke="#D8E1EC" stroke-width="2"/>
+    <g fill="#526580" font-size="18" font-weight="500">
+      <text x="39" y="108">구현 방식</text>
+      <text x="324" y="108">조회별 할당량</text>
+      <text x="1081" y="108" text-anchor="end">합계</text>
+    </g>
+    <g font-size="23" font-weight="700">
+      <text x="39" y="160">기존 배열 방식</text>
+      <text x="39" y="240">중복 조회 제거</text>
+      <text x="39" y="320" fill="#08665F">ListPool 적용</text>
+    </g>
+    <g fill="#E7EDF5">
+      <rect x="324" y="129" width="608" height="48" rx="6"/>
+      <rect x="324" y="209" width="608" height="48" rx="6"/>
+      <rect x="324" y="289" width="608" height="48" rx="6"/>
+    </g>
+    <g fill="#345FBD">
+      <rect x="324" y="129" width="448" height="48" rx="6"/>
+      <rect x="324" y="209" width="224" height="48" rx="6"/>
+    </g>
+    <g fill="#127A73">
+      <rect x="772" y="129" width="160" height="48" rx="6"/>
+      <rect x="548" y="209" width="160" height="48" rx="6"/>
+    </g>
+    <path d="M548 129V177" stroke="#FAFBFD" stroke-width="2"/>
+    <g font-size="21" font-weight="600" text-anchor="middle" fill="#FFFFFF">
+      <text x="436" y="160">112 B</text>
+      <text x="660" y="160">112 B</text>
+      <text x="852" y="160">80 B</text>
+      <text x="436" y="240">112 B</text>
+      <text x="628" y="240">80 B</text>
+    </g>
+    <text x="628" y="320" text-anchor="middle" font-size="20" font-weight="500" fill="#42556E">같은 두 조회에 리스트 재사용</text>
+    <g text-anchor="end" font-size="29" font-weight="700">
+      <text x="1081" y="162">304 B</text>
+      <text x="1081" y="242">192 B</text>
+      <text x="1081" y="322" fill="#08665F">0 B</text>
+    </g>
+    <path d="M38 365H1082" stroke="#D8E1EC" stroke-width="2"/>
+    <text x="39" y="405" fill="#4A5E78" font-size="19">Unity Editor 6000.3.13f1 · 예열 후 각 조건을 10,000회씩 5번 측정 · 조회 구간 평균</text>
+  </g>
+</svg>

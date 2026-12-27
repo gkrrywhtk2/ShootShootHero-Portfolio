@@ -4,7 +4,7 @@
 
 전투 중에 스킬을 골라 조합하면서 몰려오는 몬스터를 막는 게임입니다. 스킬과 몬스터의 동작부터 모바일 결제, 스테이지 제작, 출시 후 밸런스 조정에 필요한 도구까지 직접 개발했습니다.
 
-[전투 시스템 C# 코드](https://github.com/gkrrywhtk2/ProjectS) · [몬스터 정렬](https://github.com/gkrrywhtk2/ProjectS/blob/main/Scripts/Monster/MonsterSortingOrderManager.cs#L144-L187) · [오브젝트 풀링](https://github.com/gkrrywhtk2/ProjectS/blob/main/Scripts/Monster/MonsterSpawner.cs#L236-L251) · [테스트 코드](https://github.com/gkrrywhtk2/ProjectS/tree/main/Tests)
+[전투 시스템 C# 코드](https://github.com/gkrrywhtk2/ProjectS) · [몬스터 정렬](Source/MonsterSortingOrderManager.cs#L144-L187) · [오브젝트 풀링](Source/MonsterSpawner.cs#L236-L251) · [테스트 코드](https://github.com/gkrrywhtk2/ProjectS/tree/main/Tests)
 
 ## 1. 왜 사용했는가?
 

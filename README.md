@@ -4,6 +4,8 @@
 
 전투 중에 스킬을 골라 조합하면서 몰려오는 몬스터를 막는 게임입니다. 스킬과 몬스터의 동작부터 모바일 결제, 스테이지 제작, 출시 후 밸런스 조정에 필요한 도구까지 직접 개발했습니다.
 
+[전투 시스템 C# 코드](https://github.com/gkrrywhtk2/ProjectS) · [몬스터 정렬](https://github.com/gkrrywhtk2/ProjectS/blob/main/Scripts/Monster/MonsterSortingOrderManager.cs#L144-L187) · [오브젝트 풀링](https://github.com/gkrrywhtk2/ProjectS/blob/main/Scripts/Monster/MonsterSpawner.cs#L236-L251) · [테스트 코드](https://github.com/gkrrywhtk2/ProjectS/tree/main/Tests)
+
 ## 1. 왜 사용했는가?
 
 수리검과 토네이도는 공격 방식이 다르지만, 둘 다 쿨타임을 줄이는 효과가 있습니다. 이런 효과를 여러 스킬에서 함께 쓰기 위해 **ScriptableObject**로 만들었습니다.
